@@ -16,5 +16,6 @@ public class FormTest extends BaseClass {
 
 		FormPage form = new FormPage(driver);
 		form.fillForm();
+		
 	}
 }

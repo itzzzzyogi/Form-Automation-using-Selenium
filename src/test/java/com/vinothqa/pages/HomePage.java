@@ -14,9 +14,9 @@ public class HomePage {
 	WebDriver driver;
 	WebDriverWait wait;
 
-	By demoMenu = By.xpath("//a[contains(text(),'Demo Sites')]");
-	By practiceMenu = By.xpath("//a[contains(text(),'Practice Automation')]");
-	By iframeLink = By.xpath("//a[normalize-space()='iFrames']");
+	By demoMenu = By.xpath("//div[@class='collapse navbar-collapse pull-right']//a[contains(text(),'Demo Sites')]");
+	By practiceMenu = By.xpath("//div[@class='collapse navbar-collapse pull-right']//a[contains(text(),'Practice Automation')]");
+	By iframeLink = By.xpath("//div[@class='collapse navbar-collapse pull-right']//a[normalize-space()='iFrames']");
 
 	public HomePage(WebDriver driver) {
 		this.driver = driver;
